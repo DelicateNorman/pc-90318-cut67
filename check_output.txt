@@ -1,0 +1,14 @@
+No official checking program. Local proof checks only.
+
+python3 -I -B submission/seven.py
+(2, 2, 2, 2, 2, 2, 6) 7 demand 167 cap 5
+(2, 2, 2, 4, 4, 4, 4) 140 demand 291 cap 9
+(2, 2, 4, 4, 4, 4, 6) 105 demand 253 cap 7
+(4, 4, 4, 4, 6, 6, 6) 35 demand 39 cap 1
+(6, 6, 6, 6, 6, 6, 6) 1 demand 91 cap 1
+288 families: exact set equality with transvection closure
+
+python3 -I -B submission/controls.py
+Clique signatures 32177 distinct; size-15 collision verified
+Size-5 saturation: all 56 ordered odd multiplicities checked
+Incidence controls: 496 partitions including 489 changed, 14 size profiles
